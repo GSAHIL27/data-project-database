@@ -1,0 +1,4 @@
+postgres=# DROP DATABASE IF EXISTS ipl_db;
+DROP DATABASE
+postgres=# DROP USER IF EXISTS sahilgosain;
+DROP ROLE
